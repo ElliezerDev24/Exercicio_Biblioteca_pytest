@@ -1,12 +1,17 @@
-#Exeções especificas para cada classe
-class LibraryError(Exception):
+#exceptions.py
+#\biblioteca\biblioteca\exceptions.py
+
+
+# Exceções específicas para cada classe da biblioteca
+
+class ErroBiblioteca(Exception):
     """Exceção base para erros da biblioteca."""
     pass
 
-class OutOfStockError(LibraryError):
+class LivroForaDeEstoqueErro(ErroBiblioteca):
     """Exceção para quando um livro está fora de estoque."""
     pass
 
-class MaxBooksReachedError(LibraryError):
+class LimiteLivrosAtingidoErro(ErroBiblioteca):
     """Exceção para quando um usuário atinge o limite de livros emprestados."""
     pass
